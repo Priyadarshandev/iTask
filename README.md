@@ -3,6 +3,8 @@
 A simple and elegant **React + Tailwind CSS Todo App** that helps you organize and manage your daily tasks efficiently.  
 Built with **React Hooks**, **LocalStorage persistence**, and a clean responsive UI.
 
+![image alt](https://github.com/Priyadarshandev/iTask/blob/main/itask.png?raw=true)
+
 ---
 
 ## 🚀 Features
