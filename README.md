@@ -26,7 +26,3 @@ Built with **React Hooks**, **LocalStorage persistence**, and a clean responsive
 - **Tailwind CSS** (Styling)
 - **UUID** (Unique IDs for todos)
 - **React Icons** (Beautiful icons)
-
----
-
-## 🏗️ Project Structure
